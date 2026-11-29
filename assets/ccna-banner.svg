@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="40%" stop-color="#0c182c"/>
+      <stop offset="100%" stop-color="#050a14"/>
+    </linearGradient>
+    <linearGradient id="neonBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#0066FF"/>
+    </linearGradient>
+    <linearGradient id="goldHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="340" rx="16" fill="url(#bgGrad)"/>
+  
+  <!-- Network Topology Grid Mesh in background -->
+  <path d="M40 80 L180 50 L320 110 L440 60 L540 100 M180 50 L220 180 L320 110 L400 220 L540 100 M40 80 L120 220 L220 180 M220 180 L340 260 L400 220" stroke="#00d2ff" stroke-width="1.5" stroke-opacity="0.3" stroke-dasharray="4,4"/>
+
+  <!-- Network Nodes -->
+  <circle cx="40" cy="80" r="5" fill="#00D2FF"/>
+  <circle cx="180" cy="50" r="7" fill="#F59E0B"/>
+  <circle cx="320" cy="110" r="6" fill="#00D2FF"/>
+  <circle cx="440" cy="60" r="5" fill="#00D2FF"/>
+  <circle cx="540" cy="100" r="8" fill="#F59E0B"/>
+  <circle cx="120" cy="220" r="6" fill="#00D2FF"/>
+  <circle cx="220" cy="180" r="9" fill="#00D2FF" stroke="#FFF" stroke-width="2"/>
+  <circle cx="340" cy="260" r="7" fill="#F59E0B"/>
+  <circle cx="400" cy="220" r="8" fill="#00D2FF"/>
+
+  <!-- Server Rack Graphic Silhouette -->
+  <rect x="420" y="110" width="150" height="180" rx="8" fill="#0c1626" stroke="#1E293B" stroke-width="2"/>
+  <rect x="430" y="125" width="130" height="20" rx="3" fill="#13233c"/>
+  <circle cx="440" cy="135" r="3" fill="#10B981"/>
+  <circle cx="450" cy="135" r="3" fill="#F59E0B"/>
+  <rect x="430" y="155" width="130" height="20" rx="3" fill="#13233c"/>
+  <circle cx="440" cy="165" r="3" fill="#10B981"/>
+  <circle cx="450" cy="165" r="3" fill="#10B981"/>
+  <rect x="430" y="185" width="130" height="20" rx="3" fill="#13233c"/>
+  <circle cx="440" cy="195" r="3" fill="#3B82F6"/>
+  <rect x="430" y="215" width="130" height="20" rx="3" fill="#13233c"/>
+  <circle cx="440" cy="225" r="3" fill="#10B981"/>
+  <rect x="430" y="245" width="130" height="20" rx="3" fill="#13233c"/>
+  <circle cx="440" cy="255" r="3" fill="#EF4444"/>
+
+  <!-- Left Content Branding -->
+  <g transform="translate(40, 60)">
+    <!-- Cisco CCNA Badge -->
+    <rect x="0" y="0" width="170" height="50" rx="8" fill="#0a192f" stroke="#00D2FF" stroke-width="1.5"/>
+    <text x="16" y="24" font-family="system-ui, sans-serif" font-weight="900" font-size="14" fill="#00D2FF" letter-spacing="2">CISCO CERTIFIED</text>
+    <text x="16" y="42" font-family="system-ui, sans-serif" font-weight="800" font-size="16" fill="#FFF">CCNA ADVANCED</text>
+
+    <!-- Main Title -->
+    <text x="0" y="105" font-family="system-ui, sans-serif" font-weight="900" font-size="44" fill="#FFFFFF" letter-spacing="1">CCNA</text>
+    <text x="0" y="145" font-family="system-ui, sans-serif" font-weight="800" font-size="28" fill="url(#goldHighlight)">Advance Training</text>
+    
+    <text x="0" y="180" font-family="system-ui, sans-serif" font-weight="500" font-size="13" fill="#94A3B8">Hands-on GNS3 Labs • Routing &amp; Switching • Real Projects</text>
+
+    <!-- SPRAYK Tag -->
+    <rect x="0" y="205" width="176" height="32" rx="6" fill="#F59E0B"/>
+    <text x="14" y="226" font-family="system-ui, sans-serif" font-weight="800" font-size="13" fill="#0F172A">POWERED BY SPRAYK</text>
+  </g>
+</svg>
